@@ -1,0 +1,530 @@
+{
+	"info": {
+		"_postman_id": "58eebc18-cbf6-4b02-a663-3903c274b209",
+		"name": "Assignment",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "19220952"
+	},
+	"item": [
+		{
+			"name": "Category",
+			"item": [
+				{
+					"name": "Create",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"categoryName\": \"DSA Pro\",\n  \"description\": \"Courses related to software development and programming languages\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}categories/create",
+							"host": [
+								"{{local}}categories"
+							],
+							"path": [
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"categoryName\": \"DSA Pro\",\n  \"description\": \"Frontend and backend development courses\"\n}\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}categories/update/693707b986c2e8e857125ad4",
+							"host": [
+								"{{local}}categories"
+							],
+							"path": [
+								"update",
+								"693707b986c2e8e857125ad4"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "List",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}categories/list?page=1&limit=10&search=DSA&sortBy=categoryName&sortOrder=asc&fromDate=2025-01-01&toDate=2025-12-31",
+							"host": [
+								"{{local}}categories"
+							],
+							"path": [
+								"list"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "10"
+								},
+								{
+									"key": "search",
+									"value": "DSA"
+								},
+								{
+									"key": "sortBy",
+									"value": "categoryName"
+								},
+								{
+									"key": "sortOrder",
+									"value": "asc"
+								},
+								{
+									"key": "fromDate",
+									"value": "2025-01-01"
+								},
+								{
+									"key": "toDate",
+									"value": "2025-12-31"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Details",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}categories/details/6935c109212bc716f53ad07e",
+							"host": [
+								"{{local}}categories"
+							],
+							"path": [
+								"details",
+								"6935c109212bc716f53ad07e"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{local}}categories/delete/6935c109212bc716f53ad07e",
+							"host": [
+								"{{local}}categories"
+							],
+							"path": [
+								"delete",
+								"6935c109212bc716f53ad07e"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Sub Category Count",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}categories/count",
+							"host": [
+								"{{local}}categories"
+							],
+							"path": [
+								"count"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "SubCategory",
+			"item": [
+				{
+					"name": "Create",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"categoryId\": \"6935c244212bc716f53ad08d\",\n  \"subCategoryName\": \"NestJs\",\n  \"description\": \"Backend library for building Server\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}subcategories/create",
+							"host": [
+								"{{local}}subcategories"
+							],
+							"path": [
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"categoryId\": \"6935c244212bc716f53ad08d\",\n  \"subCategoryName\": \"NestJS\",\n  \"description\": \"Covers basics to advanced JavaScript topics\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}subcategories/update/69370bf902ace241d9d0a5a7",
+							"host": [
+								"{{local}}subcategories"
+							],
+							"path": [
+								"update",
+								"69370bf902ace241d9d0a5a7"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "List",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}subcategories/list?page=1&limit=10&sortBy=createdAt&sortOrder=desc&search=JavaScript&categoryId=6935c244212bc716f53ad08d",
+							"host": [
+								"{{local}}subcategories"
+							],
+							"path": [
+								"list"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "10"
+								},
+								{
+									"key": "sortBy",
+									"value": "createdAt"
+								},
+								{
+									"key": "sortOrder",
+									"value": "desc"
+								},
+								{
+									"key": "search",
+									"value": "JavaScript"
+								},
+								{
+									"key": "categoryId",
+									"value": "6935c244212bc716f53ad08d"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Details",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}subcategories/details/6935c700c14fa93037f09c41",
+							"host": [
+								"{{local}}subcategories"
+							],
+							"path": [
+								"details",
+								"6935c700c14fa93037f09c41"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{local}}subcategories/delete/6935c27b212bc716f53ad097",
+							"host": [
+								"{{local}}subcategories"
+							],
+							"path": [
+								"delete",
+								"6935c27b212bc716f53ad097"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Course",
+			"item": [
+				{
+					"name": "Create",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"Full Stack Web Development\",\n    \"description\": \"Learn frontend, backend, and databases\",\n    \"categoryIds\": [\n        {\n            \"categoryId\": \"6935c244212bc716f53ad08d\"\n        }\n    ],\n    \"subCategoryIds\": [\n        {\n            \"subCategoryId\": \"6935c700c14fa93037f09c41\"\n        },\n        {\n            \"subCategoryId\": \"6935c64fc14fa93037f09c22\"\n        }\n    ]\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}courses/create",
+							"host": [
+								"{{local}}courses"
+							],
+							"path": [
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\": \"Full Stack Web Development\",\n    \"description\": \"Learn frontend, backend, and databases\",\n    \"categoryIds\": [\n        {\n            \"categoryId\": \"6935c244212bc716f53ad08d\"\n        }\n    ],\n    \"subCategoryIds\": [\n        {\n            \"subCategoryId\": \"6935c34481d1e18b9370e7c8\"\n        },\n        {\n            \"subCategoryId\": \"6935c64fc14fa93037f09c22\"\n        }\n    ]\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}courses/update/6935ceff20fbbf46c504d1ba",
+							"host": [
+								"{{local}}courses"
+							],
+							"path": [
+								"update",
+								"6935ceff20fbbf46c504d1ba"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "List",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{local}}courses/list?page=1&limit=10&sortBy=title&sortOrder=asc&search=Web Development&categoryId=6935c244212bc716f53ad08d&subCategoryId=6935c700c14fa93037f09c41",
+							"host": [
+								"{{local}}courses"
+							],
+							"path": [
+								"list"
+							],
+							"query": [
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "limit",
+									"value": "10"
+								},
+								{
+									"key": "sortBy",
+									"value": "title"
+								},
+								{
+									"key": "sortOrder",
+									"value": "asc"
+								},
+								{
+									"key": "search",
+									"value": "Web Development"
+								},
+								{
+									"key": "categoryId",
+									"value": "6935c244212bc716f53ad08d"
+								},
+								{
+									"key": "subCategoryId",
+									"value": "6935c700c14fa93037f09c41"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Details",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{local}}courses/details/6935cc3f323264c55acee287",
+							"host": [
+								"{{local}}courses"
+							],
+							"path": [
+								"details",
+								"6935cc3f323264c55acee287"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{local}}courses/delete/6935cc3f323264c55acee287",
+							"host": [
+								"{{local}}courses"
+							],
+							"path": [
+								"delete",
+								"6935cc3f323264c55acee287"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
